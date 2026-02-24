@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT Mega Bintangmover Logistik</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+color:white;
+overflow-x:hidden;
+}
+
+/* FULL PAGE BACKGROUND */
+.main-background{
+position:relative;
+min-height:100vh;
+background:url('truck1.jpg') center/cover no-repeat fixed;
+}
+
+/* HERO TRUCK TOP HALF */
+.hero{
+position:relative;
+height:50vh;
+background:url('truck.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:30px 50px;
+border-radius:15px;
+text-align:center;
+animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+font-size:42px;
+font-weight:700;
+}
+
+.hero h2{
+margin-top:10px;
+color:#00bfff;
+}
+
+/* CENTER LAYOUT */
+.center-section{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+padding:80px 40px;
+flex-wrap:wrap;
+}
+
+/* BOX CARDS */
+.box-card{
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:20px;
+width:280px;
+box-shadow:0 0 25px rgba(0,0,0,0.5);
+transition:0.3s;
+text-align:center;
+}
+
+.box-card:hover{
+transform:translateY(-10px);
+}
+
+.box-card h3{
+margin-bottom:15px;
+color:#00bfff;
+}
+
+.max-weight{
+margin-top:15px;
+font-weight:bold;
+}
+
+/* PRICE QUOTE FORM */
+.quote-form{
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:25px;
+width:400px;
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+text-align:center;
+}
+
+.quote-form h2{
+margin-bottom:20px;
+color:#00bfff;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:none;
+}
+
+.quote-form button{
+width:100%;
+padding:15px;
+background:#00bfff;
+color:white;
+border:none;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.quote-form button:hover{
+background:#009acd;
+}
+
+/* WHATSAPP FLOAT */
+.wa-float{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:28px;
+padding:16px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.wa-float:hover{
+transform:scale(1.1);
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:900px){
+.center-section{
+flex-direction:column;
+}
+.hero{
+height:60vh;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main-background">
+
+<!-- HERO TOP HALF -->
+<section class="hero">
+<div class="hero-content">
+<h1>PT Mega Bintangmover Logistik</h1>
+<h2>Full Truck Load (FTL)</h2>
+<p>Fast • Safe • Nationwide Coverage</p>
+</div>
+</section>
+
+<!-- CENTER SECTION -->
+<section class="center-section">
+
+<!-- BOX TYPE A -->
+<div class="box-card">
+<h3>BOX TYPE A</h3>
+<p>Length: 6.9 m</p>
+<p>Width: 2.1 m</p>
+<p>Height: 2.1 m</p>
+<p class="max-weight">Max 8,000 KG</p>
+</div>
+
+<!-- PRICE QUOTE FORM CENTER -->
+<div class="quote-form">
+<h2>Price Quote</h2>
+<input type="text" placeholder="Full Name">
+<input type="text" placeholder="Pickup Location">
+<input type="text" placeholder="Destination Location">
+<input type="number" placeholder="Estimated Weight (KG)">
+<select>
+<option>Select Box Type</option>
+<option>Box Type A</option>
+<option>Box Type B</option>
+</select>
+<textarea placeholder="Additional Details"></textarea>
+<button>Request Quote</button>
+</div>
+
+<!-- BOX TYPE B -->
+<div class="box-card">
+<h3>BOX TYPE B</h3>
+<p>Length: 2.0 m</p>
+<p>Width: 2.2 m</p>
+<p>Height: 2.3 m</p>
+<p class="max-weight">Max 8,000 KG</p>
+</div>
+
+</section>
+
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/6282210110148" class="wa-float" target="_blank">💬</a>
+
+</body>
+</html>
